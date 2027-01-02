@@ -4,6 +4,8 @@ Crop one artwork into all 5 standard print ratios at true 300 DPI and download t
 
 **[Install Free on Microsoft Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/cppgijicaajnkdihonccfbnbbdpbejda)** &nbsp;&nbsp;·&nbsp;&nbsp; **[Unlock Pro Lifetime on Payhip ($15 one-time)](https://payhip.com/b/bo4Fk)**
 
+One-time lifetime purchase. Works across Chrome, Edge, and Firefox. Pure offline activation. For personal use across your own browsers.
+
 [Screenshots](#screenshots) · [Free vs. Pro](#free-vs-pro-one-time-lifetime) · [How It Works](#how-it-works-3-steps) · [Privacy](#100-local-privacy-architecture) · [FAQ](#faq)
 
 ## Screenshots
